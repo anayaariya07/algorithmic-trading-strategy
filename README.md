@@ -238,5 +238,3 @@ The results show that the SMA crossover strategy can generate positive returns u
 
 Riya Kumari
 
-B.Tech in Electronics & Electrical Engineering  
-KIIT University
